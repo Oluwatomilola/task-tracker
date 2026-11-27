@@ -1,27 +1,85 @@
-# Task Tracker (Week 1 Starter App)
+# Task Tracker
 
-A simple task tracker for the She Code Africa AI Software Engineering track. React frontend, Express backend, SQLite database.
+A full-stack task management starter app built for the She Code Africa AI Software Engineering track. It demonstrates how a React frontend communicates with an Express API backed by SQLite-style persistence.
 
-## Get your own copy
+## Features
+
+- Add tasks with a title, priority, and due date
+- Mark tasks as active or complete
+- Edit existing task titles
+- Delete tasks
+- Filter tasks by All, Active, or Done
+- View the number of remaining active tasks
+- Prioritize tasks as Low, Medium, or High
+
+## Tech Used
+
+- **Frontend:** React 18, Vite
+- **Backend:** Node.js, Express
+- **Database:** SQL.js
+- **Development tools:** npm workspaces, Concurrently
+- **Runtime requirements:** Node.js 18 or newer; Node.js 20 recommended
+
+## Setup
 
 1. Sign in to GitHub.
-2. Click **Use this template** → **Create a new repository**.
-3. Set the owner to **your own account**, name it `task-tracker`, choose **Public**, and click **Create repository**.
-4. Clone **your** new repository to your computer.
+2. Click **Use this template** and create a public repository in your account.
+3. Clone the repository:
 
-## Run it
-
-You need Node.js 18 or newer (20 recommended). Check with `node -v`.
-
+```bash
+git clone https://github.com/YOUR-USERNAME/task-tracker.git
+cd task-tracker
 ```
+
+4. Check that Node.js is installed:
+
+```bash
+node -v
+npm -v
+```
+
+5. Install the project dependencies:
+
+```bash
 npm install
+```
+
+## How to Run
+
+Start both the frontend and backend:
+
+```bash
 npm run dev
 ```
 
-Then open http://localhost:5173
+Open the application:
 
-## Week 1 assessment
+- **Frontend:** http://localhost:5173
+- **API:** http://localhost:4000
+- **Tasks endpoint:** http://localhost:4000/api/tasks
 
-Explore the app with AI and write up what you'd improve. Due by 12 noon on Saturday.
+Vite automatically proxies `/api` requests to the Express server.
 
-Read the full brief in [ASSESSMENT.md](ASSESSMENT.md).
+## Project Structure
+
+```text
+task-tracker/
+├── client/
+│   ├── src/
+│   │   ├── App.jsx       # Task interface and frontend logic
+│   │   └── main.jsx      # React application entry point
+│   ├── index.html
+│   ├── package.json
+│   └── vite.config.js    # Vite server and API proxy configuration
+├── server/
+│   ├── db.js             # Database setup and helper functions
+│   ├── server.js         # Express API and task routes
+│   └── package.json
+├── ASSESSMENT.md         # Week 1 assessment instructions
+├── package.json          # Root scripts and npm workspaces
+└── README.md
+```
+
+## Week 1 Assessment
+
+Explore the app, document at least three improvements you would make, and record the AI prompts and tools used. See [ASSESSMENT.md](ASSESSMENT.md) for the complete brief.
